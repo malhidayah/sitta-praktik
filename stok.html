@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Bahan Ajar - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h2>SITTA UT</h2>
+            <p class="muted">Informasi Stok dan Ketersediaan Bahan Ajar</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card stock-card">
+            <div class="section-head">
+                <div>
+                    <h2>Data Stok Bahan Ajar</h2>
+                    <p class="muted">Dikelola dari data dummy pada data.js</p>
+                </div>
+                <button class="btn" onclick="openModal('modalTambahStok')">+ Tambah Stok</button>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cover</th>
+                            <th>Kode Lokasi</th>
+                            <th>Kode Barang</th>
+                            <th>Nama Barang</th>
+                            <th>Jenis</th>
+                            <th>Edisi</th>
+                            <th>Stok</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stokTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 SITTA Universitas Terbuka. Sistem Informasi Tracking dan Aplikasi Bahan Ajar.</p>
+    </footer>
+
+    <div id="modalTambahStok" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalTambahStok')">&times;</span>
+            <h3>Tambah Bahan Ajar</h3>
+            <form onsubmit="tambahStok(event)">
+                <div class="form-group">
+                    <label>Kode Lokasi</label>
+                    <input type="text" id="kodeLokasi" required>
+                </div>
+                <div class="form-group">
+                    <label>Kode Barang</label>
+                    <input type="text" id="kodeBarang" required>
+                </div>
+                <div class="form-group">
+                    <label>Nama Barang</label>
+                    <input type="text" id="namaBarang" required>
+                </div>
+                <div class="form-group">
+                    <label>Jumlah Stok</label>
+                    <input type="number" id="stokAwal" min="1" required>
+                </div>
+                <button type="submit" class="btn btn-block">Simpan Data</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

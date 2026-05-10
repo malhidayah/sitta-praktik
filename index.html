@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SITTA Universitas Terbuka</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="page-center">
+        <section class="card auth-card text-center">
+            <div class="brand">SITTA UT</div>
+            <h2>Selamat Datang</h2>
+            <p class="muted">Aplikasi Pemesanan Bahan Ajar SITTA</p>
+
+            <form class="login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="Masukkan email Anda">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Masukkan password">
+                </div>
+                <button type="submit" class="btn btn-block">Masuk</button>
+            </form>
+
+            <div class="auth-actions">
+                <button class="link-button" type="button" onclick="openModal('modalLupaPwd')">Lupa Password?</button>
+                <span class="muted">Belum punya akun?</span>
+                <button class="btn btn-secondary btn-block" type="button" onclick="openModal('modalDaftar')">Daftar</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="modalLupaPwd" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalLupaPwd')">&times;</span>
+            <h3>Reset Password</h3>
+            <p>Silakan hubungi Administrator Puslaba untuk reset password.</p>
+        </div>
+    </div>
+
+    <div id="modalDaftar" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalDaftar')">&times;</span>
+            <h3>Pendaftaran Akun</h3>
+            <p>Pendaftaran akun SITTA baru hanya dapat diproses melalui pengajuan resmi UPBJJ.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 SITTA Universitas Terbuka. Sistem Informasi Tracking dan Aplikasi Bahan Ajar.</p>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" aria-live="assertive"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

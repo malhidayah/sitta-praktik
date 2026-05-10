@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h2>SITTA UT</h2>
+            <p class="muted">Sistem Informasi Tracking dan Aplikasi Bahan Ajar</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="index.html" onclick="sessionStorage.clear()">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card welcome-card">
+            <div>
+                <h1 id="greeting">Selamat Pagi</h1>
+                <p>Pilih menu di bawah untuk mengelola pemesanan dan distribusi bahan ajar.</p>
+            </div>
+            <div class="card-meta">
+                <p class="badge">Dashboard Utama</p>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            <article class="card menu-card" onclick="window.location.href='stok.html'">
+                <div class="menu-icon">📚</div>
+                <h3>Informasi Bahan Ajar</h3>
+                <p>Cek ketersediaan dan detail stok bahan ajar.</p>
+            </article>
+
+            <article class="card menu-card" onclick="window.location.href='tracking.html'">
+                <div class="menu-icon">🚚</div>
+                <h3>Tracking Pengiriman</h3>
+                <p>Lacak status pengiriman Delivery Order.</p>
+            </article>
+
+            <article class="card menu-card">
+                <div class="menu-icon">📊</div>
+                <h3>Laporan</h3>
+                <ul class="menu-list">
+                    <li>Monitoring Progress DO Bahan Ajar</li>
+                    <li>Rekap Bahan Ajar</li>
+                </ul>
+            </article>
+
+            <article class="card menu-card">
+                <div class="menu-icon">📈</div>
+                <h3>Histori Transaksi</h3>
+                <p>Ringkasan histori pemesanan bahan ajar.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 SITTA Universitas Terbuka. Sistem Informasi Tracking dan Aplikasi Bahan Ajar.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
